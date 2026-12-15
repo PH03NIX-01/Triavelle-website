@@ -1,0 +1,2371 @@
+/* =================================
+   TRIAVELLE ENTERPRISES
+   Main Stylesheet
+================================= */
+
+
+/* 1. GLOBAL SETTINGS */
+
+:root {
+    --navy: #080f20;
+    --dark: #050914;
+    --blue: #087cf5;
+    --light-blue: #42a5ff;
+    --gold: #d6ad55;
+    --silver: #c5ccd6;
+    --white: #ffffff;
+    --text: #c5ccd6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background: rgba(8, 15, 32, 0.96);
+    border-bottom: 1px solid rgba(214, 173, 85, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    color: var(--white);
+    white-space: nowrap;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+
+    object-fit: contain;
+
+    mix-blend-mode: screen;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: var(--silver);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--light-blue);
+}
+
+.nav-button {
+    background: var(--blue);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(8, 124, 245, 0.16),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            var(--dark),
+            var(--navy)
+        );
+        justify-content: space-between;
+gap: 40px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.welcome-text {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 75px);
+    line-height: 1.15;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    color: var(--silver);
+    font-size: 18px;
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+
+/* 4. BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--blue);
+    color: var(--white);
+}
+
+.primary-button:hover {
+    background: var(--gold);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+}
+
+.secondary-button:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+
+/* 5. GENERAL SECTION SETTINGS */
+
+section:not(.hero) {
+    padding: 90px 8%;
+}
+
+section:not(.hero) h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+section:not(.hero) > p {
+    color: var(--text);
+    max-width: 750px;
+}
+
+
+/* 6. ABOUT SECTION */
+
+/* =================================
+   ABOUT TRIAVELLE
+================================= */
+
+.about {
+    background: var(--navy);
+    text-align: left;
+}
+
+
+/* MAIN LAYOUT */
+
+.about-layout {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.1fr 0.9fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+
+/* ABOUT TEXT */
+
+.about-copy h2 {
+    font-size: 42px;
+    line-height: 1.3;
+
+    margin-bottom: 25px;
+}
+
+.about-copy h2 span {
+    color: var(--blue);
+    display: block;
+}
+
+.about-copy p {
+    color: var(--silver);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+}
+
+
+/* ABOUT BUTTON */
+
+.about-button {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 13px 22px;
+
+    background: var(--blue);
+
+    border-radius: 5px;
+
+    color: var(--white);
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.about-button:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+
+/* ABOUT PANEL */
+
+.about-panel {
+    background: linear-gradient(
+        145deg,
+        #142442,
+        #080f20
+    );
+
+    border: 1px solid rgba(214, 173, 85, 0.25);
+
+    border-radius: 12px;
+
+    padding: 35px;
+}
+
+
+/* INDIVIDUAL FEATURES */
+
+.about-feature {
+    display: flex;
+
+    gap: 20px;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid
+        rgba(255, 255, 255, 0.08);
+}
+
+.about-feature:last-child {
+    border-bottom: none;
+}
+
+.feature-number {
+    color: var(--gold);
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.about-feature h3 {
+    color: var(--light-blue);
+
+    margin-bottom: 8px;
+}
+
+.about-feature p {
+    color: var(--silver);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* CORE VALUES */
+
+.values-section {
+    max-width: 1250px;
+
+    margin: 90px auto 0;
+
+    text-align: center;
+}
+
+.values-section > h3 {
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+.values-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.value-item {
+    background: #101a30;
+
+    border: 1px solid
+        rgba(66, 165, 255, 0.15);
+
+    border-radius: 8px;
+
+    padding: 25px 15px;
+
+    transition: 0.3s;
+}
+
+.value-item:hover {
+    border-color: var(--gold);
+
+    transform: translateY(-5px);
+}
+
+.value-item span {
+    color: var(--gold);
+
+    font-size: 25px;
+}
+
+.value-item h4 {
+    color: var(--white);
+
+    margin-top: 10px;
+}
+
+/* 7. SERVICES SECTION */
+
+/* =================================
+   TRIAVELLE SERVICES SHOWCASE
+================================= */
+
+.services {
+    background: var(--dark);
+    text-align: center;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.section-label {
+    display: inline-block;
+
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 span {
+    color: var(--blue);
+}
+
+.section-heading p {
+    color: var(--silver);
+}
+
+
+/* SERVICE GRID */
+
+.service-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 1250px;
+    margin: auto;
+}
+
+
+/* SERVICE CARDS */
+
+.service-card {
+    background: linear-gradient(
+        145deg,
+        #111e36,
+        #080f20
+    );
+
+    border: 1px solid rgba(66, 165, 255, 0.18);
+
+    border-radius: 12px;
+
+    padding: 30px;
+
+    text-align: left;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* CARD HOVER EFFECT */
+
+.service-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--gold);
+
+    box-shadow:
+        0 12px 35px rgba(8, 124, 245, 0.12);
+}
+
+
+/* CARD TOP */
+
+.service-top {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+
+/* ICONS */
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(8, 124, 245, 0.12);
+
+    border: 1px solid rgba(66, 165, 255, 0.3);
+
+    border-radius: 10px;
+
+    color: var(--light-blue);
+
+    font-size: 27px;
+    font-weight: bold;
+}
+
+
+/* CARD NUMBERS */
+
+.service-number {
+    color: rgba(214, 173, 85, 0.55);
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* CARD HEADINGS */
+
+.service-card h3 {
+    color: var(--white);
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.service-card p {
+    color: var(--silver);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+
+/* SERVICE LIST */
+
+.service-card ul {
+    list-style: none;
+
+    margin-bottom: 25px;
+}
+
+.service-card ul li {
+    color: var(--silver);
+
+    font-size: 13px;
+
+    padding: 6px 0;
+}
+
+.service-card ul li::before {
+    content: "✓";
+
+    color: var(--gold);
+
+    margin-right: 10px;
+
+    font-weight: bold;
+}
+
+
+/* SERVICE LINKS */
+
+.service-link {
+    display: inline-block;
+
+    color: var(--light-blue);
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.service-link:hover {
+    color: var(--gold);
+    transform: translateX(4px);
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 950px) {
+
+    .service-container {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+}
+
+
+/* 8. TEAM SECTION */
+
+/* =================================
+   TRIAVELLE TEAM
+================================= */
+
+.team {
+    background: var(--dark);
+    text-align: center;
+}
+
+
+/* TEAM GRID */
+
+.team-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 1100px;
+
+    margin: 50px auto;
+}
+
+
+/* TEAM CARDS */
+
+.team-card {
+    background: linear-gradient(
+        145deg,
+        #111e36,
+        #080f20
+    );
+
+    border: 1px solid
+        rgba(66, 165, 255, 0.18);
+
+    border-radius: 12px;
+
+    padding: 35px 25px;
+
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--gold);
+
+    box-shadow:
+        0 12px 30px rgba(8, 124, 245, 0.1);
+}
+
+
+/* TEAM AVATAR */
+
+.team-avatar {
+    width: 110px;
+    height: 110px;
+
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--blue),
+        var(--navy)
+    );
+
+    border: 3px solid var(--gold);
+
+    box-shadow:
+        0 0 25px rgba(8, 124, 245, 0.2);
+}
+
+.team-avatar span {
+    color: var(--white);
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* TEAM DETAILS */
+
+.team-role {
+    color: var(--gold);
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.team-card h3 {
+    color: var(--white);
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+}
+
+.team-description {
+    color: var(--silver);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* TEAM GROWTH MESSAGE */
+
+.team-growth {
+    max-width: 800px;
+
+    margin: 60px auto 0;
+
+    padding: 35px;
+
+    background: #101a30;
+
+    border: 1px solid
+        rgba(214, 173, 85, 0.25);
+
+    border-radius: 10px;
+}
+
+.team-growth h3 {
+    color: var(--light-blue);
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+}
+
+.team-growth p {
+    color: var(--silver);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 950px) {
+
+    .about-layout {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .team-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .about-copy h2 {
+        font-size: 32px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-panel {
+        padding: 22px;
+    }
+
+    .team-growth {
+        padding: 25px;
+    }
+
+}
+
+
+/* 9. PORTFOLIO SECTION */
+
+/* =================================
+   TRIAVELLE PORTFOLIO
+================================= */
+
+.portfolio {
+    background: var(--navy);
+    text-align: center;
+}
+
+
+/* PORTFOLIO FILTERS */
+
+.portfolio-filters {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin: 35px auto 45px;
+
+}
+
+.filter-button {
+
+    padding: 10px 18px;
+
+    background: #101a30;
+
+    border: 1px solid rgba(66, 165, 255, 0.2);
+
+    border-radius: 5px;
+
+    color: var(--silver);
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+
+}
+
+.filter-button:hover,
+.filter-button.active {
+
+    background: var(--blue);
+
+    color: var(--white);
+
+    border-color: var(--blue);
+
+}
+
+
+/* PORTFOLIO GRID */
+
+.portfolio-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 1250px;
+
+    margin: auto;
+
+}
+
+
+/* PROJECT CARDS */
+
+.portfolio-card {
+
+    background: #101a30;
+
+    border: 1px solid rgba(66, 165, 255, 0.15);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    text-align: left;
+
+    transition: 0.3s;
+
+}
+
+.portfolio-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--gold);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* PROJECT PREVIEWS */
+
+.project-preview {
+
+    height: 230px;
+
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.preview-tag {
+
+    position: absolute;
+
+    top: 12px;
+
+    left: 12px;
+
+    background: rgba(5, 9, 20, 0.8);
+
+    color: var(--gold);
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    padding: 6px 9px;
+
+    border-radius: 3px;
+
+}
+
+
+/* DESIGN PREVIEW */
+
+.design-preview {
+
+    background: linear-gradient(
+        135deg,
+        #271c36,
+        #69486b
+    );
+
+}
+
+.design-art {
+
+    text-align: center;
+
+    color: white;
+
+    border: 1px solid var(--gold);
+
+    padding: 30px 20px;
+
+    width: 85%;
+
+}
+
+.design-art span {
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: var(--gold);
+
+}
+
+.design-art h3 {
+
+    font-family: Georgia, serif;
+
+    font-size: 24px;
+
+    margin: 15px 0;
+
+}
+
+
+/* WEBSITE PREVIEW */
+
+.web-preview {
+
+    background: linear-gradient(
+        135deg,
+        #071a36,
+        #124b87
+    );
+
+}
+
+.browser-mockup {
+
+    width: 95%;
+
+    background: #f4f6fa;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    color: #13213b;
+
+}
+
+.browser-bar {
+
+    display: flex;
+
+    gap: 5px;
+
+    padding: 9px;
+
+    background: #dce1e9;
+
+}
+
+.browser-bar span {
+
+    height: 7px;
+
+    width: 7px;
+
+    background: #718096;
+
+    border-radius: 50%;
+
+}
+
+.mockup-navigation {
+
+    padding: 10px;
+
+    font-size: 9px;
+
+    font-weight: bold;
+
+    background: white;
+
+}
+
+.mockup-content {
+
+    padding: 20px;
+
+    background: linear-gradient(
+        120deg,
+        #e7efff,
+        #ffffff
+    );
+
+}
+
+.mockup-content h3 {
+
+    font-size: 18px;
+
+}
+
+.mockup-content p {
+
+    font-size: 9px;
+
+    margin: 8px 0;
+
+}
+
+.mockup-button {
+
+    display: inline-block;
+
+    background: var(--blue);
+
+    color: white;
+
+    padding: 6px 12px;
+
+    font-size: 8px;
+
+}
+
+
+/* DOCUMENT PREVIEW */
+
+.document-preview {
+
+    background: linear-gradient(
+        135deg,
+        #1d314b,
+        #435b76
+    );
+
+}
+
+.document-mockup {
+
+    background: white;
+
+    width: 65%;
+
+    height: 185px;
+
+    padding: 18px;
+
+    color: #14213d;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+}
+
+.document-heading {
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+}
+
+.document-subheading {
+
+    font-size: 8px;
+
+    font-weight: bold;
+
+    margin: 12px 0;
+
+}
+
+.document-line {
+
+    height: 4px;
+
+    background: #dce2ea;
+
+    margin: 8px 0;
+
+}
+
+.document-line.short {
+
+    width: 65%;
+
+}
+
+
+/* BRANDING PREVIEW */
+
+.branding-preview {
+
+    background: linear-gradient(
+        135deg,
+        #101c37,
+        #443b25
+    );
+
+}
+
+.branding-art {
+
+    text-align: center;
+
+    color: white;
+
+}
+
+.branding-circle {
+
+    height: 65px;
+
+    width: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin: auto auto 15px;
+
+    border: 2px solid var(--gold);
+
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    font-size: 30px;
+
+}
+
+.branding-art p {
+
+    font-size: 11px;
+
+    color: var(--silver);
+
+}
+
+
+/* DIGITAL DASHBOARD PREVIEW */
+
+.digital-preview {
+
+    background: linear-gradient(
+        135deg,
+        #071c35,
+        #075b73
+    );
+
+}
+
+.dashboard-mockup {
+
+    width: 90%;
+
+    background: #101a30;
+
+    border: 1px solid rgba(66, 165, 255, 0.3);
+
+    padding: 20px;
+
+    color: white;
+
+}
+
+.dashboard-mockup h3 {
+
+    font-size: 12px;
+
+    margin-bottom: 18px;
+
+}
+
+.dashboard-boxes {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.dashboard-boxes div {
+
+    flex: 1;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #087cf5;
+
+    border-radius: 4px;
+
+    font-size: 11px;
+
+}
+
+.dashboard-line {
+
+    height: 5px;
+
+    background: #344765;
+
+    margin-top: 12px;
+
+}
+
+
+/* PROJECT INFORMATION */
+
+.project-info {
+
+    padding: 25px;
+
+}
+
+.project-category {
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    font-weight: bold;
+
+}
+
+.project-info h3 {
+
+    color: white;
+
+    font-size: 18px;
+
+    margin: 12px 0;
+
+}
+
+.project-info p {
+
+    color: var(--silver);
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+
+}
+
+.project-link {
+
+    color: var(--light-blue);
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+}
+
+.project-link:hover {
+
+    color: var(--gold);
+
+}
+
+
+/* PORTFOLIO FOOTER */
+
+.portfolio-footer {
+
+    margin-top: 60px;
+
+}
+
+.portfolio-footer p {
+
+    color: var(--silver);
+
+    margin-bottom: 20px;
+
+}
+
+
+/* HIDDEN PROJECTS */
+
+.portfolio-card[hidden] {
+
+    display: none;
+
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 950px) {
+
+    .portfolio-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .portfolio-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .portfolio-filters {
+
+        gap: 8px;
+
+    }
+
+    .filter-button {
+
+        font-size: 11px;
+
+        padding: 9px 12px;
+
+    }
+
+}
+
+/* 10. CONTACT SECTION */
+
+.contact {
+    background: linear-gradient(
+        135deg,
+        #101d38,
+        #071020
+    );
+
+    text-align: center;
+}
+
+.contact p {
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+
+/* 11. FOOTER */
+
+footer {
+    background: #03060d;
+    border-top: 1px solid rgba(214, 173, 85, 0.2);
+
+    padding: 40px 8%;
+    text-align: center;
+}
+
+footer h3 {
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--silver);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+footer p:first-of-type {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+
+/* 12. RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .navbar {
+        padding: 15px 4%;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        font-size: 12px;
+        padding: 9px 13px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    section:not(.hero) {
+        padding: 65px 6%;
+    }
+
+    section:not(.hero) h2 {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+}
+/* =================================
+   MOBILE NAVIGATION MENU
+================================= */
+
+/* Hamburger button */
+
+.menu-toggle {
+    display: none;
+
+    background: transparent;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+
+    padding: 8px 10px;
+
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 23px;
+    height: 2px;
+
+    background: var(--white);
+
+    margin: 5px 0;
+
+    transition: 0.3s;
+}
+
+
+/* Mobile screen settings */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    /* Show hamburger button */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide navigation initially */
+
+    .nav-links {
+        display: none;
+
+        order: 3;
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+
+        padding: 10px 0;
+    }
+
+    /* Show navigation when activated */
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 8px;
+    }
+
+    .nav-links .nav-button {
+        display: inline-block;
+        width: fit-content;
+        margin-top: 8px;
+    }
+
+}
+/* =================================
+   TRIAVELLE HERO LOGO
+================================= */
+
+.hero-visual {
+    flex: 0 1 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-visual img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+
+    object-fit: contain;
+
+    mix-blend-mode: screen;
+
+    filter: drop-shadow(
+        0 0 25px rgba(8, 124, 245, 0.2)
+    );
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 360px;
+        margin: 20px auto 0;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 550px) {
+
+    .logo {
+        font-size: 18px;
+        gap: 5px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-visual {
+        max-width: 290px;
+    }
+
+}
+/* =================================
+   TRIAVELLE CONTACT CENTRE
+================================= */
+
+.contact {
+    background: linear-gradient(
+        135deg,
+        #080f20,
+        #101d38
+    );
+
+    text-align: center;
+}
+
+
+/* CONTACT GRID */
+
+.contact-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+    max-width: 1150px;
+
+    margin: 50px auto;
+
+}
+
+
+/* CONTACT CARDS */
+
+.contact-card {
+
+    background: linear-gradient(
+        145deg,
+        #142442,
+        #080f20
+    );
+
+    border: 1px solid
+        rgba(66, 165, 255, 0.2);
+
+    border-radius: 12px;
+
+    padding: 30px 22px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+}
+
+
+.contact-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--gold);
+
+    box-shadow:
+        0 12px 30px rgba(8, 124, 245, 0.12);
+
+}
+
+
+/* CONTACT ICONS */
+
+.contact-icon {
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 20px;
+
+    background: rgba(8, 124, 245, 0.12);
+
+    border: 1px solid
+        rgba(66, 165, 255, 0.3);
+
+    border-radius: 50%;
+
+    color: var(--light-blue);
+
+    font-size: 30px;
+
+}
+
+
+/* CONTACT HEADINGS */
+
+.contact-card h3 {
+
+    color: var(--white);
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* CONTACT DESCRIPTION */
+
+.contact-card p {
+
+    color: var(--silver);
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* CONTACT STATUS */
+
+.contact-status {
+
+    display: inline-block;
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 0.5px;
+
+    padding: 7px 12px;
+
+    background: rgba(214, 173, 85, 0.08);
+
+    border-radius: 20px;
+
+}
+
+
+/* CLOSING MESSAGE */
+
+.contact-closing {
+
+    max-width: 850px;
+
+    margin: 80px auto 0;
+
+    padding: 40px 25px;
+
+    border-top: 1px solid
+        rgba(214, 173, 85, 0.3);
+
+}
+
+
+.contact-closing h3 {
+
+    color: var(--white);
+
+    font-size: 26px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.contact-closing p {
+
+    color: var(--silver);
+
+    margin-bottom: 25px;
+
+}
+
+
+.contact-closing span {
+
+    color: var(--gold);
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    font-size: 17px;
+
+}
+
+
+.contact-closing h4 {
+
+    color: var(--light-blue);
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-top: 12px;
+
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 950px) {
+
+    .contact-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .contact-card {
+
+        padding: 30px 20px;
+
+    }
+
+    .contact-closing h3 {
+
+        font-size: 22px;
+
+    }
+
+}
+/* =================================
+   TRIAVELLE SERVICE REQUEST FORM
+================================= */
+
+.request-section {
+
+    max-width: 850px;
+
+    margin: 70px auto 0;
+
+    padding: 40px;
+
+    background: linear-gradient(
+        145deg,
+        #142442,
+        #080f20
+    );
+
+    border: 1px solid
+        rgba(214, 173, 85, 0.25);
+
+    border-radius: 15px;
+
+    text-align: left;
+
+}
+
+
+/* FORM INTRODUCTION */
+
+.request-intro {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+.request-intro h3 {
+
+    color: var(--white);
+
+    font-size: 28px;
+
+    margin: 12px 0;
+
+}
+
+.request-intro p {
+
+    color: var(--silver);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+/* FORM FIELDS */
+
+.form-field {
+
+    margin-bottom: 23px;
+
+}
+
+.form-field label {
+
+    display: block;
+
+    color: var(--white);
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+}
+
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+
+    width: 100%;
+
+    padding: 14px;
+
+    background: #080f20;
+
+    border: 1px solid
+        rgba(66, 165, 255, 0.25);
+
+    border-radius: 6px;
+
+    color: var(--white);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+
+}
+
+
+/* INPUT FOCUS EFFECT */
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+
+    border-color: var(--blue);
+
+    box-shadow:
+        0 0 10px rgba(8, 124, 245, 0.15);
+
+}
+
+
+/* TEXTAREA */
+
+.form-field textarea {
+
+    resize: vertical;
+
+    min-height: 140px;
+
+}
+
+
+/* SELECT OPTIONS */
+
+.form-field select option {
+
+    background: var(--navy);
+
+    color: var(--white);
+
+}
+
+
+/* REQUEST BUTTON */
+
+.request-button {
+
+    display: inline-block;
+
+    padding: 14px 25px;
+
+    background: var(--blue);
+
+    border: none;
+
+    border-radius: 5px;
+
+    color: var(--white);
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.request-button:hover {
+
+    background: var(--gold);
+
+    color: var(--dark);
+
+    transform: translateY(-3px);
+
+}
+
+
+/* FORM NOTE */
+
+.form-note {
+
+    color: var(--silver);
+
+    font-size: 11px;
+
+    margin-top: 15px;
+
+    line-height: 1.7;
+
+}
+
+
+/* GENERATED ENQUIRY */
+
+#enquiry-output {
+
+    margin-top: 35px;
+
+    padding: 25px;
+
+    background: #101a30;
+
+    border: 1px solid
+        rgba(66, 165, 255, 0.25);
+
+    border-radius: 8px;
+
+}
+
+#enquiry-output h3 {
+
+    color: var(--light-blue);
+
+    margin-bottom: 12px;
+
+}
+
+#enquiry-output > p {
+
+    color: var(--silver);
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+
+}
+
+#enquiry-message {
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: var(--dark);
+
+    border: 1px solid
+        rgba(214, 173, 85, 0.3);
+
+    border-radius: 5px;
+
+    color: var(--white);
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    resize: vertical;
+
+    margin-bottom: 15px;
+
+}
+
+#copy-status {
+
+    color: var(--gold);
+
+    margin-top: 12px;
+
+    font-size: 13px;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .request-section {
+
+        padding: 25px 18px;
+
+    }
+
+    .request-intro h3 {
+
+        font-size: 23px;
+
+    }
+
+    .request-button {
+
+        width: 100%;
+
+    }
+
+    #enquiry-output {
+
+        padding: 18px;
+
+    }
+
+}
+/* =================================
+   CLICKABLE CONTACT LINKS
+================================= */
+
+.contact-status-link {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.contact-status-link:hover {
+
+    background: var(--gold);
+
+    color: var(--dark);
+
+    transform: translateY(-2px);
+
+}
+/* =================================
+   ACCESSIBILITY: REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+    }
+
+}
+/* SKIP NAVIGATION LINK */
+
+.skip-link {
+
+    position: absolute;
+
+    top: -100px;
+
+    left: 15px;
+
+    background: var(--gold);
+
+    color: var(--dark);
+
+    padding: 12px 18px;
+
+    z-index: 2000;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+
+}
+
+.skip-link:focus {
+
+    top: 15px;
+
+}
